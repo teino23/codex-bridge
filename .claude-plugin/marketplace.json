@@ -1,0 +1,15 @@
+{
+  "name": "codex-bridge",
+  "owner": {
+    "name": "teino23",
+    "url": "https://github.com/teino23"
+  },
+  "description": "Generate images from Claude Code through the Codex CLI and your ChatGPT login.",
+  "plugins": [
+    {
+      "name": "codex-image",
+      "source": "./",
+      "description": "Generate or edit images with the Codex CLI image tool, using your ChatGPT login. No API key."
+    }
+  ]
+}

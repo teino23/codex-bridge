@@ -1,0 +1,13 @@
+{
+  "name": "codex-image",
+  "version": "1.0.0",
+  "description": "Generate or edit images with the Codex CLI image tool, using your ChatGPT login. No API key.",
+  "author": {
+    "name": "teino23",
+    "url": "https://github.com/teino23"
+  },
+  "homepage": "https://github.com/teino23/codex-bridge",
+  "repository": "https://github.com/teino23/codex-bridge",
+  "license": "MIT",
+  "keywords": ["codex", "chatgpt", "image-generation", "skill"]
+}
